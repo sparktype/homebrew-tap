@@ -24,7 +24,7 @@ class Debrief < Formula
   end
 
   test do
-    assert_match "0.8.0", shell_output("#{bin}/debrief help")
+    assert_match "0.8.2", shell_output("#{bin}/debrief help")
     assert_match "install", shell_output("#{bin}/debrief help")
   end
 end
