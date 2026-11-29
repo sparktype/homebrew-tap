@@ -1,8 +1,8 @@
 class Debrief < Formula
   desc "Local TTS for Codex, Claude Code, Grok, and Gemini CLI"
   homepage "https://github.com/sparktype/debrief"
-  url "https://github.com/sparktype/debrief/releases/download/v0.8.0/debrief-v0.8.0-arm64.tar.gz"
-  sha256 "a4aba5566f2323245551efae156eeea82addb16eedfbcee3d165141a773449ff"
+  url "https://github.com/sparktype/debrief/releases/download/v0.8.1/debrief-v0.8.1-arm64.tar.gz"
+  sha256 "9e95aa1d0d3117d16b6c768a6cad64feaf0a874a6b6bc18633a919b2c672034e"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
