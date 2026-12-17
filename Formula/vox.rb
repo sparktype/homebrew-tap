@@ -1,8 +1,8 @@
 class Vox < Formula
   desc "Local TTS for Codex, Claude Code, Grok, and Gemini CLI"
-  homepage "https://github.com/sparktype/debrief"
-  url "https://github.com/sparktype/debrief/releases/download/v0.9.0/vox-v0.9.0-arm64.tar.gz"
-  sha256 "fb131e56cb4a72305604c4504fa6febf0f03e7b7f15590370ff46b052bf00cf8"
+  homepage "https://github.com/sparktype/vox"
+  url "https://github.com/sparktype/vox/releases/download/v0.10.0/vox-v0.10.0-arm64.tar.gz"
+  sha256 "8da9cea3190deb42703270d5433d40deba1a43180aabd68e43cc6aae682fde9a"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -18,8 +18,11 @@ class Vox < Formula
         vox init
         vox install
 
+      After upgrading Vox, run vox install to refresh the hooks and skills.
+      Restart your coding agent after setup.
+
       If you use debrief, follow the migration guide:
-        https://github.com/sparktype/debrief/blob/v0.9.0/README.md#debrief에서-옮기기
+        https://github.com/sparktype/vox/blob/v0.10.0/README.md#기존-설치에서-vox로-옮기기
     EOS
   end
 
